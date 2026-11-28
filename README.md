@@ -19,16 +19,35 @@ The protocol is documented in [PROTOCOL.md](PROTOCOL.md).
 
 Download the archive for your system from the
 [releases page](../../releases): `n1d-windows-x86_64.zip` or `n1d-macos-aarch64.tar.gz`
-(Apple Silicon). Unpack it and run `n1d`. VSD Craft must not be running at the same time.
+(Apple Silicon). VSD Craft must not be running at the same time.
 
-On first start n1d writes a starter config and prints its location:
+1. Put `n1d` where it will live, for example `%LOCALAPPDATA%\Programs\n1d\` on Windows or
+   `~/Applications/n1d/` on macOS.
+2. From a terminal in that folder run `n1d install`. This makes n1d start at login (per user,
+   no admin rights) and starts it now.
 
-| OS | Config file |
-|---|---|
-| Windows | `%APPDATA%\n1d\config.toml` |
-| macOS | `~/Library/Application Support/n1d/config.toml` |
+n1d runs in the background with a tray icon (Windows) or menu-bar icon (macOS). Its menu shows
+whether the N1 is connected and which layout is active, and has **Edit config**, **Reload
+config**, **Show log**, **Start at login** and **Quit**.
 
-Use `n1d --config PATH` to use another file.
+`n1d uninstall` stops it starting at login. Running `n1d` by hand works too; only one copy runs
+at a time.
+
+| | Windows | macOS |
+|---|---|---|
+| Config | `%APPDATA%\n1d\config.toml` | `~/Library/Application Support/n1d/config.toml` |
+| Log | `%LOCALAPPDATA%\n1d\n1d.log` | `~/Library/Logs/n1d.log` |
+| Start at login | `HKCU\…\CurrentVersion\Run` value `n1d` | LaunchAgent `~/Library/LaunchAgents/io.github.dwheale.n1d.plist` |
+
+A starter config is written on first start. Options:
+
+```
+n1d [--config PATH] [--foreground] [--no-tray]
+n1d install [--config PATH]
+n1d uninstall
+```
+
+`--foreground` shows the live log in a console window instead of the log file.
 
 ### macOS notes
 
@@ -61,7 +80,7 @@ action = { type = "media", key = "volume_up" }
 Layouts are tried in order and the first match wins; a layout without `hostname`/`os` matches
 any machine.
 
-Logging goes to the console; set `RUST_LOG=debug` for more detail.
+Set `RUST_LOG=debug` for a more detailed log.
 
 ## Build from source
 

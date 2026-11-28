@@ -18,9 +18,14 @@ image = { version = "0.25", default-features = false, features = ["jpeg", "png",
 log = "0.4"
 serde = { version = "1", features = ["derive"] }
 toml = "0.8"
+tray-icon = "0.27.0"
+tao = "0.38.0"
 
 [profile.release]
 lto = true
 codegen-units = 1
 strip = true
 opt-level = "s"
+
+[target."cfg(windows)".dependencies]
+windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_System_Console", "Win32_System_Registry"] }
