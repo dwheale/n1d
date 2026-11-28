@@ -25,12 +25,12 @@ jobs:
           - os: windows-latest
             target: x86_64-pc-windows-msvc
             asset: n1d-windows-x86_64.zip
-          - os: macos-14
+          - os: macos-15
             target: aarch64-apple-darwin
             asset: n1d-macos-aarch64.tar.gz
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Rust toolchain
         run: rustup toolchain install stable --profile minimal --target ${{ matrix.target }} && rustup default stable
       - run: cargo test --release --target ${{ matrix.target }}
