@@ -1,0 +1,102 @@
+{
+  "lcd_keys": [
+    "0x01",
+    "0x02",
+    "0x03",
+    "0x04",
+    "0x05",
+    "0x06",
+    "0x07",
+    "0x08",
+    "0x09",
+    "0x0a",
+    "0x0b",
+    "0x0c",
+    "0x0d",
+    "0x0e",
+    "0x0f"
+  ],
+  "steps": {
+    "extra_1": [
+      {
+        "id": 30,
+        "state": 1
+      },
+      {
+        "id": 30,
+        "state": 2
+      }
+    ],
+    "extra_2": [
+      {
+        "id": 31,
+        "state": 1
+      },
+      {
+        "id": 31,
+        "state": 0
+      }
+    ],
+    "extra_3": [],
+    "knob_press": [
+      {
+        "id": 35,
+        "state": 1
+      },
+      {
+        "id": 35,
+        "state": 0
+      }
+    ],
+    "knob_hold": [
+      {
+        "id": 35,
+        "state": 1
+      },
+      {
+        "id": 35,
+        "state": 0
+      }
+    ],
+    "knob_cw": [
+      {
+        "id": 50,
+        "state": 0
+      }
+    ],
+    "knob_ccw": [
+      {
+        "id": 50,
+        "state": 0
+      }
+    ],
+    "knob_cw_fast": [
+      {
+        "id": 51,
+        "state": 0
+      },
+      {
+        "id": 51,
+        "state": 0
+      },
+      {
+        "id": 51,
+        "state": 0
+      },
+      {
+        "id": 51,
+        "state": 0
+      },
+      {
+        "id": 51,
+        "state": 0
+      }
+    ],
+    "key_hold": [
+      {
+        "id": 1,
+        "state": 1
+      }
+    ]
+  }
+}

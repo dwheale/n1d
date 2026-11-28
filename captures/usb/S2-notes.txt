@@ -1,0 +1,8 @@
+S2 capture start 23:03:46.402 (VSD Craft already running, Favorite Websites profile)
+kill VSD Craft 23:33:25.422 (UI hung)
+relaunch 23:33:28.763
+select GIF Wallpaper profile 23:33:55.817
+S3 brightness start 23:34:51.846: drag to 100, 0, 50 with ~3s pauses
+S5 rotate 180 at 23:35:15.843
+S5 screen-off=1min set at 23:35:40.765
+screen-off back to Never, settings closed 23:37:29.709

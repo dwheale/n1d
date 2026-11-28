@@ -1,0 +1,5 @@
+capture start 19:09:53
+launch 19:10:01.792
+idle end 19:11:03.837
+user exit reported 19:20:14.112
+stop 19:21:00.246

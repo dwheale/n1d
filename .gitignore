@@ -1,0 +1,19 @@
+# Rust build output
+/target/
+
+# Python
+__pycache__/
+*.pyc
+
+# Other people's repositories, cloned for reference only
+/refs/
+
+# VSD Craft captures: raw traffic and extracted images contain VSD Craft's bundled artwork
+/captures/usb/*.pcap
+/captures/usb/*.pcapng
+/captures/usb/*/
+/captures/usb/current.log
+/captures/usb/stop.flag
+
+# Crash log left by VSD Craft's embedded browser
+/debug.log

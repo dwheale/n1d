@@ -1,0 +1,300 @@
+{
+  "extra1_taps": [
+    {
+      "id": 30,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 30,
+      "state": 0,
+      "held_s": 0.094
+    },
+    {
+      "id": 30,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 30,
+      "state": 0,
+      "held_s": 0.062
+    },
+    {
+      "id": 30,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 30,
+      "state": 0,
+      "held_s": 0.078
+    },
+    {
+      "id": 30,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 30,
+      "state": 0,
+      "held_s": 0.078
+    }
+  ],
+  "extra1_holds": [
+    {
+      "id": 30,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 30,
+      "state": 0,
+      "held_s": 0.969
+    },
+    {
+      "id": 30,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 30,
+      "state": 0,
+      "held_s": 3.015
+    }
+  ],
+  "extra2_taps": [
+    {
+      "id": 31,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 31,
+      "state": 0,
+      "held_s": 0.14
+    },
+    {
+      "id": 31,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 31,
+      "state": 0,
+      "held_s": 0.109
+    },
+    {
+      "id": 31,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 31,
+      "state": 0,
+      "held_s": 0.11
+    },
+    {
+      "id": 31,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 31,
+      "state": 0,
+      "held_s": 0.109
+    }
+  ],
+  "extra2_holds": [
+    {
+      "id": 31,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 31,
+      "state": 0,
+      "held_s": 1.047
+    },
+    {
+      "id": 31,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 31,
+      "state": 0,
+      "held_s": 3.14
+    }
+  ],
+  "knob_taps": [
+    {
+      "id": 35,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 35,
+      "state": 0,
+      "held_s": 0.141
+    },
+    {
+      "id": 35,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 35,
+      "state": 0,
+      "held_s": 0.125
+    },
+    {
+      "id": 35,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 35,
+      "state": 0,
+      "held_s": 0.141
+    },
+    {
+      "id": 35,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 35,
+      "state": 0,
+      "held_s": 0.187
+    }
+  ],
+  "knob_holds": [
+    {
+      "id": 35,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 35,
+      "state": 0,
+      "held_s": 1.078
+    },
+    {
+      "id": 35,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 35,
+      "state": 0,
+      "held_s": 2.938
+    }
+  ],
+  "key1_taps": [
+    {
+      "id": 1,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 1,
+      "state": 0,
+      "held_s": 0.141
+    },
+    {
+      "id": 1,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 1,
+      "state": 0,
+      "held_s": 0.094
+    },
+    {
+      "id": 1,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 1,
+      "state": 0,
+      "held_s": 0.094
+    },
+    {
+      "id": 1,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 1,
+      "state": 0,
+      "held_s": 0.078
+    }
+  ],
+  "key1_holds": [
+    {
+      "id": 1,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 1,
+      "state": 0,
+      "held_s": 1.281
+    },
+    {
+      "id": 1,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 1,
+      "state": 0,
+      "held_s": 3.11
+    },
+    {
+      "id": 1,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 1,
+      "state": 0,
+      "held_s": 0.125
+    },
+    {
+      "id": 1,
+      "state": 1,
+      "held_s": null
+    }
+  ],
+  "two_keys": [
+    {
+      "id": 1,
+      "state": 0,
+      "held_s": null
+    },
+    {
+      "id": 1,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 1,
+      "state": 0,
+      "held_s": 2.172
+    },
+    {
+      "id": 1,
+      "state": 1,
+      "held_s": null
+    },
+    {
+      "id": 1,
+      "state": 0,
+      "held_s": 0.859
+    }
+  ]
+}

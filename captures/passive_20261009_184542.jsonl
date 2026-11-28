@@ -1,0 +1,4 @@
+{"t": 302.766, "wall": 1791597045.5007963, "src": "vendor0", "event": "disconnect"}
+{"t": 302.766, "wall": 1791597045.5007963, "src": "consumer", "event": "disconnect"}
+{"t": 306.594, "wall": 1791597049.3337798, "src": "vendor0", "event": "reconnect"}
+{"t": 306.594, "wall": 1791597049.3337798, "src": "consumer", "event": "reconnect"}

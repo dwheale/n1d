@@ -1,0 +1,89 @@
+﻿Packets:
+  wait:20000 (pause 20000 ms)
+  dis        1025 bytes: 00 43 52 54 00 00 44 49 53  + 1016 zero bytes   |CRT..DIS|
+  connect    1025 bytes: 00 43 52 54 00 00 43 4f 4e 4e 45 43 54  + 1012 zero bytes   |CRT..CONNECT|
+Keepalive every 8s while listening:
+  connect    1025 bytes: 00 43 52 54 00 00 43 4f 4e 4e 45 43 54  + 1012 zero bytes   |CRT..CONNECT|
+  20.000s sent dis        -> write returned 1025
+  20.000s sent connect    -> write returned 1025
+Listening 180s for input reports...
+  28.140s keepalive connect
+  36.031s keepalive connect
+  44.140s keepalive connect
+  52.062s keepalive connect
+  60.187s keepalive connect
+  68.094s keepalive connect
+  73.094s IN len=512 41 43 4b 00 00 4f 4b 00 00 04 01  (+501 zero bytes)
+  73.203s IN len=512 41 43 4b 00 00 4f 4b 00 00 04  (+502 zero bytes)
+  73.531s IN len=512 41 43 4b 00 00 4f 4b 00 00 04 01  (+501 zero bytes)
+  73.734s IN len=512 41 43 4b 00 00 4f 4b 00 00 04  (+502 zero bytes)
+  74.453s IN len=512 41 43 4b 00 00 4f 4b 00 00 05 01  (+501 zero bytes)
+  74.609s IN len=512 41 43 4b 00 00 4f 4b 00 00 05  (+502 zero bytes)
+  76.031s keepalive connect
+  77.109s IN len=512 41 43 4b 00 00 4f 4b 00 00 07 01  (+501 zero bytes)
+  77.312s IN len=512 41 43 4b 00 00 4f 4b 00 00 07  (+502 zero bytes)
+  81.344s IN len=512 41 43 4b 00 00 4f 4b 00 00 03 01  (+501 zero bytes)
+  81.359s IN len=512 41 43 4b 00 00 4f 4b 00 00 03  (+502 zero bytes)
+  83.437s IN len=512 41 43 4b 00 00 4f 4b 00 00 02 01  (+501 zero bytes)
+  83.453s IN len=512 41 43 4b 00 00 4f 4b 00 00 02  (+502 zero bytes)
+  84.062s keepalive connect
+  86.344s IN len=512 41 43 4b 00 00 4f 4b 00 00 02 01  (+501 zero bytes)
+  86.890s IN len=512 41 43 4b 00 00 4f 4b 00 00 02  (+502 zero bytes)
+  90.156s IN len=512 41 43 4b 00 00 4f 4b 00 00 1e 01  (+501 zero bytes)
+  90.281s IN len=512 41 43 4b 00 00 4f 4b 00 00 1e 02  (+501 zero bytes)
+  90.359s IN len=512 41 43 4b 00 00 4f 4b 00 00 1f 01  (+501 zero bytes)
+  90.469s IN len=512 41 43 4b 00 00 4f 4b 00 00 1f  (+502 zero bytes)
+  90.984s IN len=512 41 43 4b 00 00 4f 4b 00 00 33  (+502 zero bytes)
+  91.031s IN len=512 41 43 4b 00 00 4f 4b 00 00 33  (+502 zero bytes)
+  91.078s IN len=512 41 43 4b 00 00 4f 4b 00 00 33  (+502 zero bytes)
+  91.125s IN len=512 41 43 4b 00 00 4f 4b 00 00 33  (+502 zero bytes)
+  91.281s IN len=512 41 43 4b 00 00 4f 4b 00 00 32  (+502 zero bytes)
+  91.328s IN len=512 41 43 4b 00 00 4f 4b 00 00 32  (+502 zero bytes)
+  91.375s IN len=512 41 43 4b 00 00 4f 4b 00 00 32  (+502 zero bytes)
+  91.531s IN len=512 41 43 4b 00 00 4f 4b 00 00 33  (+502 zero bytes)
+  91.578s IN len=512 41 43 4b 00 00 4f 4b 00 00 33  (+502 zero bytes)
+  91.609s IN len=512 41 43 4b 00 00 4f 4b 00 00 33  (+502 zero bytes)
+  91.672s IN len=512 41 43 4b 00 00 4f 4b 00 00 33  (+502 zero bytes)
+  91.765s IN len=512 41 43 4b 00 00 4f 4b 00 00 32  (+502 zero bytes)
+  91.797s IN len=512 41 43 4b 00 00 4f 4b 00 00 32  (+502 zero bytes)
+  91.844s IN len=512 41 43 4b 00 00 4f 4b 00 00 32  (+502 zero bytes)
+  91.875s IN len=512 41 43 4b 00 00 4f 4b 00 00 32  (+502 zero bytes)
+  92.015s IN len=512 41 43 4b 00 00 4f 4b 00 00 33  (+502 zero bytes)
+  92.015s keepalive connect
+  92.047s IN len=512 41 43 4b 00 00 4f 4b 00 00 33  (+502 zero bytes)
+  92.828s IN len=512 41 43 4b 00 00 4f 4b 00 00 1e 01  (+501 zero bytes)
+  93.328s IN len=512 41 43 4b 00 00 4f 4b 00 00 1e  (+502 zero bytes)
+  93.969s IN len=512 41 43 4b 00 00 4f 4b 00 00 32  (+502 zero bytes)
+  94.031s IN len=512 41 43 4b 00 00 4f 4b 00 00 32  (+502 zero bytes)
+  94.125s IN len=512 41 43 4b 00 00 4f 4b 00 00 32  (+502 zero bytes)
+  94.390s IN len=512 41 43 4b 00 00 4f 4b 00 00 33  (+502 zero bytes)
+  94.437s IN len=512 41 43 4b 00 00 4f 4b 00 00 33  (+502 zero bytes)
+  94.578s IN len=512 41 43 4b 00 00 4f 4b 00 00 33  (+502 zero bytes)
+  94.656s IN len=512 41 43 4b 00 00 4f 4b 00 00 33  (+502 zero bytes)
+  94.812s IN len=512 41 43 4b 00 00 4f 4b 00 00 33  (+502 zero bytes)
+  94.953s IN len=512 41 43 4b 00 00 4f 4b 00 00 33  (+502 zero bytes)
+  95.828s IN len=512 41 43 4b 00 00 4f 4b 00 00 32  (+502 zero bytes)
+  96.109s IN len=512 41 43 4b 00 00 4f 4b 00 00 32  (+502 zero bytes)
+  96.250s IN len=512 41 43 4b 00 00 4f 4b 00 00 32  (+502 zero bytes)
+  96.469s IN len=512 41 43 4b 00 00 4f 4b 00 00 32  (+502 zero bytes)
+  97.640s IN len=512 41 43 4b 00 00 4f 4b 00 00 23 01  (+501 zero bytes)
+  97.844s IN len=512 41 43 4b 00 00 4f 4b 00 00 23  (+502 zero bytes)
+  97.984s IN len=512 41 43 4b 00 00 4f 4b 00 00 23 01  (+501 zero bytes)
+  98.125s IN len=512 41 43 4b 00 00 4f 4b 00 00 23  (+502 zero bytes)
+  98.265s IN len=512 41 43 4b 00 00 4f 4b 00 00 23 01  (+501 zero bytes)
+  98.390s IN len=512 41 43 4b 00 00 4f 4b 00 00 23  (+502 zero bytes)
+  98.531s IN len=512 41 43 4b 00 00 4f 4b 00 00 23 01  (+501 zero bytes)
+  98.640s IN len=512 41 43 4b 00 00 4f 4b 00 00 23  (+502 zero bytes)
+ 100.062s keepalive connect
+ 108.172s keepalive connect
+ 116.094s keepalive connect
+ 124.031s keepalive connect
+ 132.125s keepalive connect
+ 140.015s keepalive connect
+ 148.109s keepalive connect
+ 156.047s keepalive connect
+ 164.156s keepalive connect
+ 172.047s keepalive connect
+ 180.172s keepalive connect
+ 188.078s keepalive connect
+ 196.187s keepalive connect

@@ -1,0 +1,12 @@
+﻿Packets:
+  wait:5000  (pause 5000 ms)
+  mod:3      1025 bytes: 00 43 52 54 00 00 4d 4f 44 00 00 33  + 1013 zero bytes   |CRT..MOD..3|
+  wait:2000  (pause 2000 ms)
+  dis        1025 bytes: 00 43 52 54 00 00 44 49 53  + 1016 zero bytes   |CRT..DIS|
+  connect    1025 bytes: 00 43 52 54 00 00 43 4f 4e 4e 45 43 54  + 1012 zero bytes   |CRT..CONNECT|
+   5.000s sent mod:3      -> write returned 1025
+   7.000s sent dis        -> write returned 1025
+   7.000s sent connect    -> write returned 1025
+Listening 120s for input reports...
+  42.016s READ ERROR (read error); waiting for re-enumeration
+  45.844s reopened b'\\\\?\\HID#VID_5548&PID_1002&MI_00#7&35520cc4&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}'

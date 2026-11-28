@@ -1,0 +1,79 @@
+# n1d configuration. Changes are picked up automatically while n1d runs.
+#
+# Controls:
+#   key1 .. key15       LCD keys in reading order (top-left is key1); image + action
+#   strip1 .. strip3    strip screen slots, left to right; image only
+#   extra1, extra2      the two buttons left of the knob; action only
+#   knob_press, knob_left, knob_right   knob press and one detent each way; action only
+#
+# Button fields (all optional):
+#   label = "Text"            ("\n" for a second line)
+#   color = "#rrggbb"         background, default black
+#   text_color = "#rrggbb"    default white
+#   image = "icons/x.png"     relative to this file; PNG, JPEG, GIF (first frame), BMP, WebP
+#   action = { type = ... }:
+#     { type = "keys", keys = "ctrl+shift+m" }      (ctrl, shift, alt/option, cmd/win, f1-f12,
+#                                                     enter, esc, tab, space, arrows, letters...)
+#     { type = "media", key = "play_pause" }        (next, previous, mute, volume_up, volume_down)
+#     { type = "text", text = "Hello" }
+#     { type = "run", command = "notepad.exe", args = [] }
+#     { type = "open", target = "https://example.com" }
+#     { type = "brightness", step = 10 }            (device brightness, negative to dim)
+
+brightness = 60
+# font = "C:/Windows/Fonts/segoeui.ttf"   # default: a system font
+
+# Layouts are tried in order; the first whose hostname/os rules match is used.
+# A layout without rules matches every machine, so keep it last.
+
+# [[layout]]
+# name = "mac"
+# os = "macos"
+# [layout.controls.key1]
+# label = "Spotlight"
+# action = { type = "keys", keys = "cmd+space" }
+
+[[layout]]
+name = "default"
+
+[layout.controls.key1]
+label = "Play\nPause"
+color = "#1f4e79"
+action = { type = "media", key = "play_pause" }
+
+[layout.controls.key2]
+label = "Mute"
+color = "#7a1f1f"
+action = { type = "media", key = "mute" }
+
+[layout.controls.key3]
+label = "Next"
+color = "#1f4e79"
+action = { type = "media", key = "next" }
+
+[layout.controls.strip3]
+label = "Volume"
+color = "#303030"
+
+[layout.controls.knob_left]
+action = { type = "media", key = "volume_down" }
+
+[layout.controls.knob_right]
+action = { type = "media", key = "volume_up" }
+
+[layout.controls.knob_press]
+action = { type = "media", key = "mute" }
+
+[layout.controls.extra1]
+action = { type = "brightness", step = -10 }
+
+[layout.controls.extra2]
+action = { type = "brightness", step = 10 }
+
+[layout.controls.strip1]
+label = "Dim"
+color = "#303030"
+
+[layout.controls.strip2]
+label = "Bright"
+color = "#303030"

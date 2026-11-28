@@ -1,0 +1,23 @@
+﻿Packets:
+  wait:5000  (pause 5000 ms)
+  dis        1025 bytes: 00 43 52 54 00 00 44 49 53  + 1016 zero bytes   |CRT..DIS|
+  connect    1025 bytes: 00 43 52 54 00 00 43 4f 4e 4e 45 43 54  + 1012 zero bytes   |CRT..CONNECT|
+Keepalive every 8s while listening:
+  connect    1025 bytes: 00 43 52 54 00 00 43 4f 4e 4e 45 43 54  + 1012 zero bytes   |CRT..CONNECT|
+   5.000s sent dis        -> write returned 1025
+   5.000s sent connect    -> write returned 1025
+Listening 120s for input reports...
+  13.110s keepalive connect
+  21.016s keepalive connect
+  29.125s keepalive connect
+  37.032s keepalive connect
+  45.125s keepalive connect
+  53.016s keepalive connect
+  61.141s keepalive connect
+  69.032s keepalive connect
+  77.157s keepalive connect
+  85.063s keepalive connect
+  93.172s keepalive connect
+ 101.063s keepalive connect
+ 109.188s keepalive connect
+ 117.110s keepalive connect
